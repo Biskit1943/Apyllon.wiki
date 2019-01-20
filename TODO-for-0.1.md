@@ -1,6 +1,6 @@
 TODO
-- [ ] pause (must have | low)
-- [ ] previous (must have | low)
+- [x] pause (must have | low)
+- [x] previous (must have | low)
 - [ ] upload (must have | high)
 - [ ] Cover-Art (should have | middle)
 - [ ] Metadata (should have | high)
